@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kotitalouspalvelut</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; }
+.tabs { overflow: hidden; background: #333; display: flex; }
+.tabs button {
+  background-color: inherit; color: white; padding: 14px 20px;
+  border: none; outline: none; cursor: pointer; flex: 1;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+.tabs button:hover { background-color: #ddd; color: black; }
+.tabs button.active { background-color: #1abc9c; color: white; }
+.tabcontent { display: none; padding: 20px; max-width: 900px; margin: 0 auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+th { background-color: #f2f2f2; }
+@media (max-width: 700px) {
+  .tabcontent > div, .tabcontent img { max-width:100%; margin-left:0 !important;}
+  .tabcontent { padding-top: 10px; }
+}
+@media (min-width: 701px) {
+  .profile-container { display: flex; flex-direction: row; align-items: flex-start; }
+  .profile-image { width: 220px; border-radius: 10px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.2);}
+  .profile-desc { margin-left: 30px; flex: 1; }
+}
+@media (max-width: 700px) {
+  .profile-container { display: block;}
+  .profile-image { width: 90%; margin: 0 auto 16px auto; display: block;}
+  .profile-desc { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="tabs">
+  <button class="tablinks active" onclick="showTab(event, 'Home')">Esittely</button>
+  <button class="tablinks" onclick="showTab(event, 'Services')">Palvelut &amp; Hinta</button>
+  <button class="tablinks" onclick="showTab(event, 'Carwash')">Autopesu hinnat</button>
+  <button class="tablinks" onclick="showTab(event, 'Contact')">Yhteydenotto</button>
+</div>
+
+<div id="Home" class="tabcontent" style="display: block;">
+  <div class="profile-container">
+    <img src="Screenshot_2025-06-10-09-29-43-42_254de13a4bc8758c9908fff1f73e3725.jpg" alt="Profiilikuva" class="profile-image" />
+    <div class="profile-desc">
+      <h2>Minusta</h2>
+      <p>Olen 24-vuotias helsinkiläinen, joka tarjoaa ikkunanpesu- ja autopesupalveluita kotitalouksille. Kokemusta löytyy kiinteistöjen ikkunanpesusta ja autojen pesusta. Lisäksi hallitsen auton ikkunoiden tummennuksen, renkaiden vaihdon sekä kipsilevyseinien paikkaamisen ja tasoitemaalauksen.</p>
+      <ul>
+        <li>Palveluni ovat joustavia ja toteutan ne aina asiakkaan toiveiden mukaisesti.</li>
+        <li>Käytän laadukkaita ja ympäristöystävällisiä pesuaineita, jotka suojaavat sekä pintoja että luontoa.</li>
+        <li>Tarjoan kilpailukykyiset hinnat ja nopean aikataulun, jotta palvelu olisi mahdollisimman sujuvaa ja vaivatonta.</li>
+        <li>Asiakastyytyväisyys on minulle tärkeintä, ja teen työni aina huolellisesti ja ammattitaidolla.</li>
+        <li>Voin myös auttaa kodin ja auton pienissä korjaustöissä, joten ota rohkeasti yhteyttä, mikäli tarvitset monipuolista apua.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div id="Services" class="tabcontent">
+  <h2>Palvelut ja hinnat</h2>
+  <h3>Kotitaloasunnot</h3>
+  <table>
+    <tr>
+      <th>Kokoluokka</th>
+      <th>Kodin pinta-ala</th>
+      <th>Hinta</th>
+      <th>Kotitalous-vähennyksellä</th>
+    </tr>
+    <tr>
+      <td>S</td>
+      <td>0 – 59 m<sup>2</sup></td>
+      <td>99,90 €</td>
+      <td>64,94 €</td>
+    </tr>
+    <tr>
+      <td>M</td>
+      <td>60 – 89 m<sup>2</sup></td>
+      <td>139,90 €</td>
+      <td>90,94 €</td>
+    </tr>
+    <tr>
+      <td>L</td>
+      <td>90 – 119 m<sup>2</sup></td>
+      <td>180,90 €</td>
+      <td>117,59 €</td>
+    </tr>
+    <tr>
+      <td>XL</td>
+      <td>120 – 149 m<sup>2</sup></td>
+      <td>229,90 €</td>
+      <td>149,44 €</td>
+    </tr>
+    <tr>
+      <td>XXL</td>
+      <td>150 – 199 m<sup>2</sup></td>
+      <td>329,90 €</td>
+      <td>214,44 €</td>
+    </tr>
+    <tr>
+      <td>XXXL</td>
+      <td>200 – 249 m<sup>2</sup></td>
+      <td>429,90 €</td>
+      <td>279,44 €</td>
+    </tr>
+    <tr>
+      <td colspan="4">Suurimmat (yli 250 m<sup>2</sup>) - Pyydä tarjous!</td>
+    </tr>
+  </table>
+  <h3>Omakoti-, rivi- ja paritalot</h3>
+  <table>
+    <tr>
+      <th>Kokoluokka</th>
+      <th>Kodin pinta-ala</th>
+      <th>Hinta</th>
+      <th>Kotitalous-vähennyksellä</th>
+    </tr>
+    <tr>
+      <td>S</td>
+      <td>0 – 99 m<sup>2</sup></td>
+      <td>129,90 €</td>
+      <td>84,44 €</td>
+    </tr>
+    <tr>
+      <td>M</td>
+      <td>100 – 149 m<sup>2</sup></td>
+      <td>199,90 €</td>
+      <td>129,94 €</td>
+    </tr>
+    <tr>
+      <td>L</td>
+      <td>150 – 199 m<sup>2</sup></td>
+      <td>289,90 €</td>
+      <td>188,43 €</td>
+    </tr>
+    <tr>
+      <td>XL</td>
+      <td>200 – 249 m<sup>2</sup></td>
+      <td>389,90 €</td>
+      <td>253,43 €</td>
+    </tr>
+    <tr>
+      <td>2XL</td>
+      <td>250 – 349 m<sup>2</sup></td>
+      <td>489,90 €</td>
+      <td>318,43 €</td>
+    </tr>
+    <tr>
+      <td>3XL</td>
+      <td>350 – 449 m<sup>2</sup></td>
+      <td>629,90 €</td>
+      <td>409,43 €</td>
+    </tr>
+    <tr>
+      <td colspan="4">Suurimmat (> 450 m<sup>2</sup>) - Pyydä tarjous!</td>
+    </tr>
+  </table>
+</div>
+
+<div id="Carwash" class="tabcontent">
+  <h2>Autopesu hinnat</h2>
+  <table>
+    <tr>
+      <th>Palvelu</th>
+      <th>Hinta</th>
+      <th>Kuvaus</th>
+    </tr>
+    <tr>
+      <td>Peruspesu</td>
+      <td>30 €</td>
+      <td>Ulkopesu, vanteet ja ikkunat</td>
+    </tr>
+    <tr>
+      <td>Pesu + sisäpuhdistus</td>
+      <td>50 €</td>
+      <td>Ulkopesu sekä sisäimurointi ja pintojen puhdistus</td>
+    </tr>
+    <tr>
+      <td>Ikkunoiden tummennus</td>
+      <td>Pyydä tarjous</td>
+      <td>Ammattilaisen tekemä tummennus</td>
+    </tr>
+    <tr>
+      <td>Renkaiden vaihto</td>
+      <td>25 €</td>
+      <td>Tasapainotus ja vaihto</td>
+    </tr>
+  </table>
+</div>
+
+<div id="Contact" class="tabcontent">
+  <h2>Yhteydenotto</h2>
+  <ul style="list-style: none; padding: 0; font-size: 1.05em;">
+    <li>
+      <span style="font-size:1.2em; margin-right:8px;">&#9742;</span> 
+      Puhelinnumero: <a href="tel:+358400851222">+358400851222</a>
+    </li>
+    <li>
+      <span style="font-size:1.2em; margin-right:8px;">&#9993;</span> 
+      Sähköposti: <a href="mailto:chrrpav@gmail.com">chrrpav@gmail.com</a>
+    </li>
+  </ul>
+  <form>
+    <label>Nimi:</label><br />
+    <input type="text" name="name" required /><br /><br />
+    <label>Sähköposti:</label><br />
+    <input type="email" name="email" required /><br /><br />
+    <label>Viesti:</label><br />
+    <textarea name="message" rows="4" required></textarea><br /><br />
+    <button type="submit">Lähetä</button>
+  </form>
+</div>
+
+<script>
+function showTab(evt, tabName) {
+  var tabcontent = document.getElementsByClassName("tabcontent");
+  for (var i=0; i<tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  var tablinks = document.getElementsByClassName("tablinks");
+  for (var i=0; i<tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+</script>
+
+</body>
+</html>
